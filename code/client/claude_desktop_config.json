@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "spyder-books-ec2": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote@latest",
+        "http://44.225.226.126:3000/sse",
+        "--allow-http"
+      ]
+    }
+  }
+}
